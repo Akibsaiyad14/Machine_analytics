@@ -1,0 +1,13 @@
+{
+    "runOn": "r_nytt_factory1, r_nytt_factory2,r_nytt_factory5",
+    "addsecond": "0",
+    "shallowDebug": "1",
+    "debug": "1",
+    "machinePartsLog": "machinePartsLog",
+    "machineParts": "machineParts",
+    "machinePartsLogMachineId": "machineId",
+    "machinePartsLogInsertTime": "insertTime",
+    "machinePartsMachineId": "machineId",
+    "mtconnectState": "{'ACTIVE':'running', 'INTERRUPTED': 'waiting', 'INTERRUPTED':'waiting', 'STOPPED':'stopped', 'READY':'waiting'}",
+    "ioState": "{'1':'running', '0':'stopped'}"
+}

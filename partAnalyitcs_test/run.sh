@@ -1,0 +1,1 @@
+cd /home/arsh2/ftp/part_analytics && source env/bin/activate && python main.py >log/log.txt

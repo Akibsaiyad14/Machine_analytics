@@ -1,0 +1,3 @@
+This folder is requre.
+if there is no file git will ignore this folder.
+all db files are not uploaded to git.

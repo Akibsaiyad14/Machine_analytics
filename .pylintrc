@@ -1,0 +1,6 @@
+[FORMAT]
+max-line-length=240
+variable-naming-style=camelCase
+argument-naming-style=camelCase
+function-naming-style=camelCase
+Module-naming-style=camelCase
